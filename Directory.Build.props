@@ -1,0 +1,25 @@
+<Project>
+  <!--
+    Configuración común para TODOS los proyectos de la solución.
+    Centralizarla aquí evita repetir propiedades en cada .csproj
+    y garantiza que todos compilen con las mismas reglas.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+
+    <!-- Tipos de referencia anulables: el compilador nos avisa de posibles NullReferenceException. -->
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- Buenas prácticas: ninguna advertencia pasa desapercibida. -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+
+    <!-- Genera documentación XML a partir de los comentarios /// -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- CS1591: no exigimos /// en absolutamente todos los miembros públicos. -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+</Project>

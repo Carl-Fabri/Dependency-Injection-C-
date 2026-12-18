@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>DependencyInjection.Examples</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Contenedor de inyección de dependencias oficial de .NET (el mismo que usa ASP.NET Core). -->
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.1" />
+  </ItemGroup>
+
+</Project>
